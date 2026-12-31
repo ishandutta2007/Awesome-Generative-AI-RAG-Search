@@ -1,2 +1,139 @@
 # Awesome-Generative-AI-RAG-Search
 
+# Top Generative AI & RAG Search Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Retrieval-Augmented Generation (RAG), Vector Databases, Hybrid Semantic Retrieval, Reranking & GraphRAG*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Generative AI & RAG Search**. These tools chunk, embed, index, and retrieve proprietary documents, enterprise knowledge bases, and real-time operational data using dense vectors, sparse BM25 keywords, rerankers, and knowledge graphs to ground Large Language Models (LLMs) in accurate, verifiable context.
+
+**Examples** include Elastic Generative AI Integration (RAG Support), Pinecone, Weaviate Cloud, Qdrant Cloud, Vectara, Ragie, Cohere, LangChain, LlamaIndex, and Glean (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, high-performance vector search engines, hybrid retrieval pipelines, document parsing/chunking frameworks, and GraphRAG orchestration — ideal for AI engineers, search architects, and developers building grounded, hallucination-resistant GenAI applications.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[Elastic Generative AI Integration (ESRE / RAG Support)](https://elastic.co)**  
+  Enterprise RAG and vector search platform built into Elasticsearch offering ELSER sparse neural models, hybrid BM25 + dense vector retrieval, and Elastic AI Assistant.
+
+- **[Pinecone](https://pinecone.io)**  
+  Serverless managed vector database built for ultra-low-latency semantic search, hybrid sparse-dense indexing, metadata filtering, and billion-scale RAG workloads.
+
+- **[Weaviate Cloud](https://weaviate.io)**  
+  Fully managed AI-native vector database service supporting hybrid search, generative feedback loops, multi-tenancy, and modular embedding integrations.
+
+- **[Qdrant Cloud](https://qdrant.tech)**  
+  Managed high-performance vector similarity search engine written in Rust featuring payload filtering, binary/scalar quantization, and sparse+dense hybrid retrieval.
+
+- **[Vectara](https://vectara.com)**  
+  End-to-end serverless RAG-as-a-Service platform providing grounded generation, hallucination evaluation (HHEM), hybrid retrieval, and enterprise access controls.
+
+- **[Ragie](https://ragie.ai)**  
+  Managed RAG-as-a-Service infrastructure handling document ingestion, semantic chunking, multimodal parsing, and hybrid retrieval via simple APIs.
+
+- **[Cohere (Embed, Rerank & Command)](https://cohere.com)**  
+  Enterprise AI platform renowned for high-accuracy multilingual embedding models, cross-encoder Rerank APIs, and retrieval-augmented generation models.
+
+- **[LangSmith / LangChain Cloud](https://langchain.com)**  
+  Managed observability, evaluation, and deployment platform for LangChain and LangGraph RAG pipelines, agentic retrieval workflows, and prompt versioning.
+
+- **[LlamaCloud (LlamaIndex)](https://llamaindex.ai)**  
+  Managed enterprise data framework featuring LlamaParse complex document parsing and production RAG retrieval pipelines for LLM applications.
+
+- **[Glean](https://glean.com)**  
+  AI-powered enterprise work assistant and workplace RAG search engine connecting to 100+ SaaS tools with real-time permission-aware knowledge retrieval.
+
+## Open-Source GitHub Projects
+
+- **[LlamaIndex](https://github.com)**  
+  Leading open-source data framework for connecting custom data sources to LLMs with advanced indexing, hybrid retrieval, query routing, and agentic RAG workflows.
+
+- **[LangChain](https://github.com)**  
+  Comprehensive open-source framework for building context-aware LLM and RAG applications with hundreds of document loaders, vector store integrations, and retrieval chains.
+
+- **[Qdrant](https://github.com)**  
+  High-performance open-source vector search engine and database written in Rust featuring HNSW indexing, rich JSON payload filtering, and sparse-dense hybrid search.
+
+- **[Weaviate](https://github.com)**  
+  Open-source AI-native vector database supporting hybrid BM25 + vector search, GraphQL/REST APIs, and pluggable vectorizer modules.
+
+- **[Milvus](https://github.com)**  
+  Cloud-native, distributed open-source vector database engineered for massive-scale similarity search, multi-vector hybrid queries, and GPU-accelerated indexing.
+
+- **[Chroma](https://github.com)**  
+  Developer-friendly open-source AI-native embedding database designed for rapid RAG prototyping, local persistence, and Python/JavaScript applications.
+
+- **[pgvector](https://github.com)**  
+  Popular open-source vector similarity search extension for PostgreSQL enabling exact and approximate nearest neighbor (HNSW/IVFFlat) retrieval alongside relational SQL data.
+
+- **[OpenSearch (Neural & k-NN Search)](https://github.com)**  
+  Apache 2.0-licensed open-source distributed search engine providing hybrid lexical + dense vector retrieval, neural sparse search, and conversational RAG pipelines.
+
+- **[Vespa](https://github.com)**  
+  High-performance open-source search and vector database engine executing real-time hybrid ranking, ColBERT late-interaction scoring, and ML inference at scale.
+
+- **[Haystack (deepset)](https://github.com)**  
+  Modular, production-ready open-source orchestration framework for building customizable RAG pipelines, hybrid search systems, and document question-answering apps.
+
+- **[RAGFlow](https://github.com)**  
+  Open-source RAG engine powered by deep document understanding offering layout-aware chunking, grounded citations, and visual workflow orchestration.
+
+- **[Onyx (formerly Danswer)](https://github.com)**  
+  Open-source enterprise workplace RAG and AI search platform uniting 40+ SaaS connectors (Slack, Drive, Confluence, Jira, GitHub) with permission-aware hybrid retrieval.
+
+- **[Microsoft GraphRAG](https://github.com)**  
+  Open-source modular graph-based RAG system that extracts knowledge graphs and community summaries from unstructured text to answer complex global sensemaking queries.
+
+- **[LightRAG](https://github.com)**  
+  Fast, lightweight open-source GraphRAG framework combining dual-level knowledge graph retrieval with vector search for efficient multi-hop reasoning.
+
+- **[Kotaemon](https://github.com)**  
+  Clean, customizable open-source RAG UI and document QA tool supporting hybrid retrieval, multi-modal PDF parsing, and inline citation highlighting.
+
+- **[Verba (Weaviate)](https://github.com)**  
+  Open-source, end-to-end Retrieval-Augmented Generation web application showcasing modular chunking, semantic caching, and transparent source attribution.
+
+- **[Unstructured](https://github.com)**  
+  Open-source document ingestion and preprocessing library converting PDFs, Word docs, HTML, and slides into clean, structured elements ready for RAG chunking.
+
+- **[Docling (IBM)](https://github.com)**  
+  High-accuracy open-source document conversion library parsing complex PDFs, tables, and reading order into clean Markdown and JSON for generative AI pipelines.
+
+### Additional Strong Open-Source Options
+
+- **[Rerankers (AnswerDotAI)](https://github.com)** for lightweight open-source cross-encoder, ColBERT, and FlashRank re-ranking models to boost RAG precision.
+- **[LanceDB](https://github.com)** for serverless, embedded open-source multimodal vector search built on the columnar Lance file format.
+- **[Crawl4AI](https://github.com)** for LLM-friendly open-source web crawling and clean Markdown extraction to feed RAG knowledge bases.
+- **[Ragas](https://github.com)** for open-source RAG evaluation metrics measuring faithfulness, answer relevance, and context recall.
+- Many community **hybrid BM25 + dense vector RRF (Reciprocal Rank Fusion) recipes** and **local Ollama + Qdrant / pgvector starter stacks**.
+
+**Frameworks for building custom systems**: Combine **Docling / Unstructured** (document parsing) with **Qdrant / pgvector / OpenSearch** (hybrid vector + BM25 storage), **Rerankers** (precision cross-encoder scoring), **LlamaIndex / Haystack** (orchestration), and **Ragas** (automated evaluation) for a production-grade open-source RAG platform.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- RAG systems retrieving internal company documents, tickets, or customer records must enforce document-level Access Control Lists (ACLs) and tenant metadata filtering before passing context to an LLM to prevent unauthorized data leakage.
+- Indexed external documents can contain hidden prompt-injection payloads; implement input/output guardrails, strict system-prompt boundaries, and verifiable source citations.
+
+---
+
+**Made for AI engineers, search architects, ML researchers, and open-source builders.**  
+Let's make Generative AI and RAG search more open, accurate, and grounded.
