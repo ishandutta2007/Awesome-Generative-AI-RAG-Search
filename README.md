@@ -1,6 +1,6 @@
 # Awesome-Generative-AI-RAG-Search
 
-# Top Generative AI & RAG Search Ecosystem
+## Top Generative AI & RAG Search Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Retrieval-Augmented Generation (RAG), Vector Databases, Hybrid Semantic Retrieval, Reranking & GraphRAG*  
