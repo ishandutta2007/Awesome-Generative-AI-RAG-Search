@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Generative AI and RAG Search Banner" width="100%" />
+</p>
+
 # Awesome Generative AI & RAG Search
 
 ## Curated List of Vector Databases, Hybrid Retrieval, Rerankers & GraphRAG Tools
