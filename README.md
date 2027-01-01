@@ -20,6 +20,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global Generative AI, vector database, and enterprise RAG search market is estimated at **$4B–$6B+** and growing rapidly as enterprises ground LLMs in proprietary data. The sector is **moderately fragmented** across specialized vector databases, orchestration frameworks, and end-to-end workplace search platforms, with strong open-source adoption preventing pure winner-take-all consolidation.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
