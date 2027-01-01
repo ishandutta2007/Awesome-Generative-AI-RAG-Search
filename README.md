@@ -18,17 +18,17 @@ This repository curates the leading **SaaS platforms** and **open-source GitHub 
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Generative AI, vector database, and enterprise RAG search market is estimated at **$4B–$6B+** and growing rapidly as enterprises ground LLMs in proprietary data. The sector is **moderately fragmented** across specialized vector databases, orchestration frameworks, and end-to-end workplace search platforms, with strong open-source adoption preventing pure winner-take-all consolidation.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -43,7 +43,7 @@ The global Generative AI, vector database, and enterprise RAG search market is e
 | **[Vectara](https://vectara.com)** | End-to-end serverless RAG-as-a-Service platform providing grounded generation, hallucination evaluation (HHEM), hybrid retrieval, and enterprise access controls. | $100,000/yr (Enterprise SaaS) | 30-day free trial with core platform features | ~$50M+ valuation |
 | **[Ragie](https://ragie.ai)** | Managed RAG-as-a-Service infrastructure handling document ingestion, semantic chunking, multimodal parsing, and hybrid retrieval via simple APIs. | $100/mo (Starter) | Free Developer tier: 1,000 pages, 1,000 retrievals, 10 GB stream | ~$15M+ valuation |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Dify](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Open-source LLM app development platform featuring a visual RAG pipeline, document indexing, hybrid retrieval, and agentic workflow orchestration.
@@ -128,7 +128,7 @@ The global Generative AI, vector database, and enterprise RAG search market is e
 
 **Frameworks for building custom systems**: Combine **Docling / Unstructured** (document parsing) with **Qdrant / pgvector / OpenSearch** (hybrid vector + BM25 storage), **Rerankers** (precision cross-encoder scoring), **LlamaIndex / Haystack** (orchestration), and **Ragas** (automated evaluation) for a production-grade open-source RAG platform.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -137,7 +137,7 @@ The global Generative AI, vector database, and enterprise RAG search market is e
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - RAG systems retrieving internal company documents, tickets, or customer records must enforce document-level Access Control Lists (ACLs) and tenant metadata filtering before passing context to an LLM to prevent unauthorized data leakage.
