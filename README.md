@@ -151,5 +151,17 @@ Star the repo if you find it useful!
 
 ---
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Generative-AI-RAG-Search&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Generative-AI-RAG-Search&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Generative AI & RAG Search**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with fellow AI engineers and builders.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
 **Made for AI engineers, search architects, ML researchers, and open-source builders.**  
 Let's make Generative AI and RAG search more open, accurate, and grounded.
