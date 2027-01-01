@@ -1,12 +1,12 @@
-# Awesome-Generative-AI-RAG-Search
+# Awesome Generative AI & RAG Search
 
-## Top Generative AI & RAG Search Ecosystem
+## Curated List of Vector Databases, Hybrid Retrieval, Rerankers & GraphRAG Tools
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Retrieval-Augmented Generation (RAG), Vector Databases, Hybrid Semantic Retrieval, Reranking & GraphRAG*  
+**Best SaaS Platforms & Open-Source GitHub Projects for Retrieval-Augmented Generation (RAG)**  
+*Focused on Vector Databases, Hybrid Semantic Search, Document Parsing, Cross-Encoder Reranking & Knowledge Graph RAG*  
 **Last updated: January 2027**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Generative AI & RAG Search**. These tools chunk, embed, index, and retrieve proprietary documents, enterprise knowledge bases, and real-time operational data using dense vectors, sparse BM25 keywords, rerankers, and knowledge graphs to ground Large Language Models (LLMs) in accurate, verifiable context.
+This repository curates the leading **SaaS platforms** and **open-source GitHub projects** for **Generative AI & RAG Search**. These production-ready tools chunk, embed, index, and retrieve proprietary documents, enterprise knowledge bases, and real-time operational data using dense vector embeddings, sparse BM25 keyword search, neural rerankers, and GraphRAG to ground Large Language Models (LLMs) in accurate, verifiable context.
 
 **Examples** include Elastic Generative AI Integration (RAG Support), Pinecone, Weaviate Cloud, Qdrant Cloud, Vectara, Ragie, Cohere, LangChain, LlamaIndex, and Glean (the category leaders). 
 
